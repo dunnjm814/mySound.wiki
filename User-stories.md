@@ -87,6 +87,9 @@ As a user I would like a page dedicated to myself where I can save info and see 
 * How can I change my page banner image?
 * Inbox for messages from other users at some point?
 
+### Acceptance Criteria
+1. As an authorized user, after I log in 
+
 ## Waveform
 As a user It would be fun to see waveforms representing the track that is currently playing.
 
