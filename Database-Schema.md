@@ -25,6 +25,7 @@ A database schema for mySound using Sequelize ORM
 |`title`        | string      |                          |
 |`description`  | text        |                          |
 |`awsUrl`       | string      | not null, foreign key (?)|
+|`userId`       | integer     | not null, foreign key    |
 |`trackImg`     | string      | foreign key (?)          |
 
 ### Feedback
