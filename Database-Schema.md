@@ -10,7 +10,7 @@ A database schema for mySound using Sequelize ORM
 |`profilePic`   | string      | aws                      |
 |`bannerPic`    | string      | aws                      |
 |`description`  | text        |                          |
-|`userTracks`   | integer     | foreign key              |
+
 
 ### Tracks
 |**Column name**|**data type**|**details**               |
@@ -18,7 +18,7 @@ A database schema for mySound using Sequelize ORM
 |`id`           | integer     |not null, primary key     |
 |`title`        | string      |                          |
 |`description`  | text        |                          |
-|`awsUrl`       | string      | not null, foreign key (?)|
+|`source`       | string      | not null                 |
 |`userId`       | integer     | not null, foreign key    |
 |`trackImg`     | string      | foreign key (?)          |
 |`private`      | boolean     | not null                 |
